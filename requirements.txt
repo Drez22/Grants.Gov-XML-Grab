@@ -1,0 +1,6 @@
+# grants.gov XML Extractor — Python dependencies
+#
+# All other dependencies (csv, zipfile, re, json, logging,
+# xml.etree.ElementTree) are part of the Python standard library.
+
+requests>=2.31.0
